@@ -1,3 +1,5 @@
+> **Archived.** Built in October 2025 as a full software-lifecycle workflow for Claude Code, with specialised agents, slash commands and a Python tool for code search and a feature graph. Claude Code has since added its own task management and agent teams (January and February 2026). No longer maintained.
+
 # Claude Code Workflow System
 
 Advanced SDLC orchestration framework for Claude Code using specialized agents, slash commands, and CLI tooling for systematic feature development.
